@@ -149,6 +149,16 @@ MongoDB\
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Desenvolvido por
 
-Projeto criado por **Davi Afonso** durante estudos de Node.js e backend.
+<table>
+  <tr>
+    <td align="center">
+      <a href="#">
+         <img src="https://avatars.githubusercontent.com/u/89953265?v=4" width="100px;" alt="Foto de Davi Afonso no GitHub"/><br>
+        <sub>
+          <b>Davi Afonso</b>
+        </sub>
+      </a>
+    </td>
+</table>
